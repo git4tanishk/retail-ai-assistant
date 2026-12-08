@@ -5,8 +5,7 @@ import streamlit as st
 API_URL = "http://127.0.0.1:8000/api/chat"
 
 st.set_page_config(
-    page_title="NovaRetail IT Support",
-    page_icon="💻",
+    page_title="Retail IT Support Assistant",
     layout="centered",
 )
 
@@ -48,11 +47,11 @@ st.markdown("""
 
 # -------------------- Header --------------------
 
-st.title("💻 NovaRetail IT Support")
+st.title("Retail IT Support Assistant")
 
 st.markdown(
     '<div class="subtitle">'
-    'Your company IT helpdesk · Simple, reliable support'
+    'Company IT helpdesk backed by FastAPI and Corrective RAG'
     '</div>',
     unsafe_allow_html=True,
 )
@@ -73,23 +72,23 @@ if "selected_topic" not in st.session_state:
 # -------------------- Topic and Question Data --------------------
 
 topics = {
-    "🌐 Network": [
+    "Network": [
         "How do I troubleshoot my VPN connection?",
         "What should I do if my VPN keeps disconnecting?",
     ],
-    "🔐 Account & Security": [
+    "Account & Security": [
         "What should I do if I cannot approve my multi-factor authentication request?",
         "What should I do if I receive an unexpected MFA request?",
     ],
-    "💻 Laptop & Devices": [
+    "Laptop & Devices": [
         "My company laptop is running slowly. What should I do?",
         "What should I do if my laptop overheats?",
     ],
-    "📦 Software": [
-        "What is NovaRetail's software installation policy?",
+    "Software": [
+        "What is the company software installation policy?",
     ],
-    "☎️ IT Helpdesk": [
-        "How can I contact the NovaRetail IT Service Desk?",
+    "IT Helpdesk": [
+        "How can I contact the IT Service Desk?",
     ],
 }
 
@@ -124,7 +123,7 @@ if not st.session_state.messages:
             st.subheader(selected_topic)
 
         with col2:
-            if st.button("← Back", key="back_to_topics"):
+            if st.button("Back", key="back_to_topics"):
                 st.session_state.selected_topic = None
                 st.rerun()
 
@@ -181,7 +180,14 @@ if question:
                 )
 
                 response.raise_for_status()
-                answer = response.json()["answer"]
+                payload = response.json()
+                answer = payload["answer"]
+                citations = payload.get("citations", [])
+                if citations:
+                    sources = "\n".join(
+                        f"- `{c['document']}` — Page {c['page']}" for c in citations
+                    )
+                    answer = f"{answer}\n\n**Sources:**\n{sources}"
 
             except requests.Timeout:
                 answer = (

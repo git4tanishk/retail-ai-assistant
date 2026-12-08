@@ -1,23 +1,9 @@
-# Python
-__pycache__/
-*.pyc
-venv/
-.venv/
-env/
-
-# Environment variables
 .env
-.env.*
-
-# IDE
-.vscode/
-.idea/
-
-# Database
-*.db
-chroma_db/
-vectorstore/
-
-# System
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+data/chroma_db/
 .DS_Store
-Thumbs.db

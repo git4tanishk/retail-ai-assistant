@@ -1,0 +1,201 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1207 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F1 13 Tf
+(RetailCorp IT Guide: Hardware, POS Systems & Service Desk SLA \(Page 1 of 3\)) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(1. Corporate Laptop Performance and Overheating Guide) Tj
+T*
+/F1 10.5 Tf
+(If your company laptop is running slowly:) Tj
+T*
+/F1 10.5 Tf
+(1. Save your work and perform a full system restart \(not sleep\) at least once per week.) Tj
+T*
+/F1 10.5 Tf
+(2. Close unused browser tabs and memory-heavy applications in Task Manager or Activity) Tj
+T*
+/F1 10.5 Tf
+(Monitor.) Tj
+T*
+/F1 10.5 Tf
+(3. Verify at least 15% of SSD storage remains free for virtual memory and OS updates.) Tj
+T*
+/F1 10.5 Tf
+(4. Install pending OS and firmware updates in Company Portal / Jamf.) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 10.5 Tf
+(If your laptop overheats or fans run continuously:) Tj
+T*
+/F1 10.5 Tf
+(- Place the laptop on a hard, flat desk surface; never operate it on cloth, carpets, or) Tj
+T*
+/F1 10.5 Tf
+(soft packaging that blocks bottom intake vents.) Tj
+T*
+/F1 10.5 Tf
+(- Unplug non-essential USB hubs or external monitors temporarily and end runaway CPU) Tj
+T*
+/F1 10.5 Tf
+(processes. If thermal shutdowns or loud grinding fan noises occur, open a Hardware ticket.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1010 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F1 13 Tf
+(RetailCorp IT Guide: Hardware, POS Systems & Service Desk SLA \(Page 2 of 3\)) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(2. Point-of-Sale \(POS\) Terminals and Store Peripherals) Tj
+T*
+/F1 10.5 Tf
+(Store checkout registers, receipt printers, Zebra barcode scanners, and EMV payment) Tj
+T*
+/F1 10.5 Tf
+(pinpads) Tj
+T*
+/F1 10.5 Tf
+(must remain physically tethered at assigned lanes. Store managers must perform a visual) Tj
+T*
+/F1 10.5 Tf
+(opening inspection every morning to check EMV readers for loose bezels or skimmers.) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 10.5 Tf
+(Employees must never plug personal phones, USB flash drives, or unauthorized accessories) Tj
+T*
+/F1 10.5 Tf
+(into POS terminals. If a POS terminal freezes during checkout, hold the power button for) Tj
+T*
+/F1 10.5 Tf
+(5 seconds to reboot and switch customers to an adjacent lane; if all lanes fail, follow) Tj
+T*
+/F1 10.5 Tf
+(the Offline Store Contingency Procedure and call P1 IT Support immediately.) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1359 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F1 13 Tf
+(RetailCorp IT Guide: Hardware, POS Systems & Service Desk SLA \(Page 3 of 3\)) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(3. RetailCorp IT Service Desk Contact Channels and SLAs) Tj
+T*
+/F1 10.5 Tf
+(Employees can reach the RetailCorp IT Service Desk through three official channels:) Tj
+T*
+/F1 10.5 Tf
+(- Self-Service Portal: https://it-portal.retail-ops.internal \(preferred for P3/P4 tickets\)) Tj
+T*
+/F1 10.5 Tf
+(- Email: it-support@retail-ops.internal) Tj
+T*
+/F1 10.5 Tf
+(- Phone Hotline: Internal extension x4400 or toll-free +1-800-555-0199) Tj
+T*
+/F1 10.5 Tf
+(  \(24/7 live coverage for P1 store outages; 6:00 AM to 10:00 PM local time daily for) Tj
+T*
+/F1 10.5 Tf
+(standard\).) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 10.5 Tf
+(Service Level Agreement \(SLA\) Targets:) Tj
+T*
+/F1 10.5 Tf
+(- Priority 1 \(P1 - Critical Store or Multi-Lane POS Outage\): 15-minute response, 2-hour) Tj
+T*
+/F1 10.5 Tf
+(resolution target.) Tj
+T*
+/F1 10.5 Tf
+(- Priority 2 \(P2 - High Single-User Work Stoppage / Locked Account\): 1-hour response,) Tj
+T*
+/F1 10.5 Tf
+(4-hour resolution.) Tj
+T*
+/F1 10.5 Tf
+(- Priority 3 \(P3 - Normal Software or Access Request\): 4-business-hour response, 2) Tj
+T*
+/F1 10.5 Tf
+(business days.) Tj
+T*
+/F1 10.5 Tf
+(- Priority 4 \(P4 - Low General How-To Question\): 1-business-day response, 5 business days.) Tj
+T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000001456 00000 n 
+0000001582 00000 n 
+0000002644 00000 n 
+0000002770 00000 n 
+0000004181 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+4307
+%%EOF

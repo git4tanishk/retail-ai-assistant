@@ -1,0 +1,210 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1353 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F1 13 Tf
+(RetailCorp IT Policy: Software Installation & Approved Applications \(Page 1 of) Tj
+T*
+/F1 13 Tf
+(3\)) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(1. Purpose and Scope) Tj
+T*
+/F1 10.5 Tf
+(This policy governs software installation, licensing, and application management on all) Tj
+T*
+/F1 10.5 Tf
+(RetailCorp corporate laptops, store back-office workstations, and point-of-sale \(POS\)) Tj
+T*
+/F1 10.5 Tf
+(systems. All full-time, part-time, and contractor staff must follow these rules.) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(2. Standard Pre-Approved Software Catalog) Tj
+T*
+/F1 10.5 Tf
+(Employees may install applications from the Company Portal \(Intune / Jamf Self Service\)) Tj
+T*
+/F1 10.5 Tf
+(without a separate ticket. Approved software categories include:) Tj
+T*
+/F1 10.5 Tf
+(- Productivity & Collaboration: Microsoft 365, Slack Enterprise, Zoom Workplace, 1Password) Tj
+T*
+/F1 10.5 Tf
+(Business.) Tj
+T*
+/F1 10.5 Tf
+(- Store & POS Operations: Lightspeed POS Terminal, Zebra Scanner Utility, Store Inventory) Tj
+T*
+/F1 10.5 Tf
+(Sync.) Tj
+T*
+/F1 10.5 Tf
+(- IT & Engineering Tools: Visual Studio Code, Python 3.11+, Git, Docker Desktop) Tj
+T*
+/F1 10.5 Tf
+(\(engineering role\).) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 10.5 Tf
+(Local administrator privileges are disabled by default on store and corporate endpoints.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1329 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F1 13 Tf
+(RetailCorp IT Policy: Software Installation & Approved Applications \(Page 2 of) Tj
+T*
+/F1 13 Tf
+(3\)) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(3. Prohibited Software and High-Risk Utilities) Tj
+T*
+/F1 10.5 Tf
+(The following software categories are strictly prohibited on RetailCorp devices:) Tj
+T*
+/F1 10.5 Tf
+(- Unapproved remote access tools \(such as TeamViewer, AnyDesk, or VNC servers\).) Tj
+T*
+/F1 10.5 Tf
+(- Personal cloud file-sync apps \(Dropbox Personal, personal Google Drive, Mega\).) Tj
+T*
+/F1 10.5 Tf
+(- Peer-to-peer \(P2P\) file sharing, torrent clients, cracked software, or keygens.) Tj
+T*
+/F1 10.5 Tf
+(- Unverified browser extensions with full page-read permissions on POS or ERP portals.) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(4. Non-Standard Software Request and Approval Workflow) Tj
+T*
+/F1 10.5 Tf
+(If an employee needs software not listed in the Company Portal:) Tj
+T*
+/F1 10.5 Tf
+(1. Submit a Software Request ticket in the IT Service Portal with business justification.) Tj
+T*
+/F1 10.5 Tf
+(2. Obtain line-manager approval inside the portal.) Tj
+T*
+/F1 10.5 Tf
+(3. Information Security completes a vendor and license review within 3 business days.) Tj
+T*
+/F1 10.5 Tf
+(4. Approved software is packaged and pushed remotely by IT Operations via Intune or Jamf.) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1019 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F1 13 Tf
+(RetailCorp IT Policy: Software Installation & Approved Applications \(Page 3 of) Tj
+T*
+/F1 13 Tf
+(3\)) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(5. License Compliance and Automated Audits) Tj
+T*
+/F1 10.5 Tf
+(IT Operations runs weekly endpoint inventory scans. Any unauthorized software detected) Tj
+T*
+/F1 10.5 Tf
+(during an audit is automatically flagged and must be removed within 24 hours. Repeated) Tj
+T*
+/F1 10.5 Tf
+(attempts to bypass endpoint controls are escalated to Information Security and HR.) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(6. Generative AI and Open-Source Tool Guidelines) Tj
+T*
+/F1 10.5 Tf
+(Staff must never paste customer personally identifiable information \(PII\), payment card) Tj
+T*
+/F1 10.5 Tf
+(numbers \(PAN/CVV\), employee records, or confidential supplier pricing into unapproved) Tj
+T*
+/F1 10.5 Tf
+(public AI websites. Only enterprise-approved AI assistants with data-retention opt-out) Tj
+T*
+/F1 10.5 Tf
+(are authorized for RetailCorp work.) Tj
+T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000001602 00000 n 
+0000001728 00000 n 
+0000003109 00000 n 
+0000003235 00000 n 
+0000004306 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+4432
+%%EOF

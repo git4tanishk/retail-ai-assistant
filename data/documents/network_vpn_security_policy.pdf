@@ -1,0 +1,189 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 939 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F1 13 Tf
+(RetailCorp IT Policy: VPN, Wi-Fi & Network Security \(Page 1 of 3\)) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(1. Corporate Wi-Fi and Store Network Segmentation) Tj
+T*
+/F1 10.5 Tf
+(RetailCorp operates three strictly segmented wireless networks across stores and offices:) Tj
+T*
+/F1 10.5 Tf
+(- RetailCorp-Staff: WPA3-Enterprise authenticated network for corporate laptops and) Tj
+T*
+/F1 10.5 Tf
+(tablets.) Tj
+T*
+/F1 10.5 Tf
+(- RetailCorp-POS: Isolated PCI-DSS VLAN reserved solely for POS registers and EMV readers.) Tj
+T*
+/F1 10.5 Tf
+(- RetailCorp-Guest: Internet-only captive network for visitors; no internal system access.) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 10.5 Tf
+(Personal smartphones must never be connected to RetailCorp-POS. Staff may not plug) Tj
+T*
+/F1 10.5 Tf
+(personal wireless routers, unauthorized Ethernet switches, or USB LTE dongles into) Tj
+T*
+/F1 10.5 Tf
+(store network jacks.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1365 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F1 13 Tf
+(RetailCorp IT Policy: VPN, Wi-Fi & Network Security \(Page 2 of 3\)) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(2. Corporate VPN Usage and Troubleshooting) Tj
+T*
+/F1 10.5 Tf
+(The RetailCorp GlobalProtect VPN client is mandatory whenever accessing ERP, inventory,) Tj
+T*
+/F1 10.5 Tf
+(or HR portals from outside a corporate office.) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 10.5 Tf
+(Standard VPN Troubleshooting Steps:) Tj
+T*
+/F1 10.5 Tf
+(1. Confirm your local Wi-Fi or home internet connection is active by loading a public) Tj
+T*
+/F1 10.5 Tf
+(site.) Tj
+T*
+/F1 10.5 Tf
+(2. Switch your VPN gateway region in GlobalProtect \(for example, US-East to US-West\).) Tj
+T*
+/F1 10.5 Tf
+(3. Flush the local DNS cache \(ipconfig /flushdns on Windows\) and restart the VPN client.) Tj
+T*
+/F1 10.5 Tf
+(4. Re-authenticate your Okta MFA prompt if the session token expired.) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 10.5 Tf
+(If your VPN keeps disconnecting repeatedly:) Tj
+T*
+/F1 10.5 Tf
+(- Move closer to the router or switch from 2.4 GHz to 5 GHz Wi-Fi.) Tj
+T*
+/F1 10.5 Tf
+(- Disable aggressive OS sleep or power-saving settings on your Wi-Fi adapter.) Tj
+T*
+/F1 10.5 Tf
+(- Disconnect from hotel or airport captive portals that block UDP port 443/IPsec traffic) Tj
+T*
+/F1 10.5 Tf
+(and test over a trusted mobile hotspot before filing a P2 network ticket.) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 876 >>
+stream
+BT
+/F1 11 Tf
+50 755 Td
+15 TL
+/F1 13 Tf
+(RetailCorp IT Policy: VPN, Wi-Fi & Network Security \(Page 3 of 3\)) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(3. Public Wi-Fi and Host Firewall Requirements) Tj
+T*
+/F1 10.5 Tf
+(When working on public Wi-Fi \(airports, cafes, hotels\), employees must keep the OS) Tj
+T*
+/F1 10.5 Tf
+(firewall enabled and connect to the GlobalProtect VPN immediately after signing in.) Tj
+T*
+/F1 10.5 Tf
+(Disabling endpoint firewall or EDR agents \(CrowdStrike Falcon\) is strictly prohibited.) Tj
+T*
+/F1 10.5 Tf
+() Tj
+T*
+/F1 13 Tf
+(4. Network Security Incident Reporting) Tj
+T*
+/F1 10.5 Tf
+(Suspected rogue access points, unusual store network slowdowns affecting card readers,) Tj
+T*
+/F1 10.5 Tf
+(or unauthorized network equipment must be reported to Security Operations and the IT) Tj
+T*
+/F1 10.5 Tf
+(Service Desk within 15 minutes of discovery.) Tj
+T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000001187 00000 n 
+0000001313 00000 n 
+0000002730 00000 n 
+0000002856 00000 n 
+0000003783 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+3909
+%%EOF
